@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150">
+  <rect width="150" height="150" rx="8" fill="#eef7f1"/>
+  <path d="M30 90 Q50 50 90 60 Q120 70 120 90 L30 90" fill="#cfead6" stroke="#9fd3ab"/>
+  <text x="75" y="82" font-size="12" text-anchor="middle" fill="#2f5a3f" font-family="Arial">Zapatillas</text>
+</svg>

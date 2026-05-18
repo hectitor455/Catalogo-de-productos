@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <!-- Define el juego de caracteres UTF-8 para soportar acentos y caracteres especiales -->
+  <meta charset="utf-8">
+  <!-- Hace que la página sea responsive (se adapta a dispositivos móviles) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Título que aparece en la pestaña del navegador -->
+  <title>Catálogo de Productos</title>
+  <!-- Sección de estilos -->
+  <style>
+    /* Estilos del cuerpo de la página */
+    body { 
+      font-family: Arial, sans-serif;  /* Tipo de letra */
+      margin: 20px;                     /* Espaciado exterior */
+      line-height: 1.5;                 /* Espacio entre líneas */
+    }
+    /* Estilos del encabezado */
+    header { margin-bottom: 20px; }
+    /* Las imágenes dentro de .productos ocupan 120px de ancho */
+    .productos img { width: 120px; height: auto; }
+    /* Estilos de la tabla */
+    table { 
+      border-collapse: collapse;        /* Elimina espacios entre bordes */
+      width: 100%;                      /* Ocupan todo el ancho */
+      margin-top: 10px; 
+    }
+    /* Estilos de celdas y encabezados */
+    th, td { 
+      border: 1px solid #ccc;           /* Borde gris claro */
+      padding: 8px;                     /* Espacio interior */
+      text-align: left;                 /* Alineación a la izquierda */
+    }
+    /* Encabezados de tabla con fondo gris */
+    th { background: #f5f5f5; }
+    /* Enlaces en contacto separados por margen */
+    .contacto a { margin-right: 12px; }
+    /* Sección de video con margen superior */
+    .video { margin-top: 16px; }
+    /* Ofertas: fondo amarillo, redondeado, con espaciado */
+    .ofertas { 
+      background: #fff3cd;              /* Fondo amarillo claro */
+      padding: 15px;                    /* Espaciado interior */
+      border-radius: 8px;               /* Esquinas redondeadas */
+      margin-top: 20px; 
+    }
+    /* Título de ofertas en rojo */
+    .ofertas h2 { color: #d9534f; }
+    /* Cada oferta es una tarjeta con bordes redondeados */
+    .oferta-item { 
+      display: inline-block;            /* Permite múltiples tarjetas en una línea */
+      background: white;                /* Fondo blanco */
+      padding: 12px;                    /* Espaciado interior */
+      margin: 8px;                      /* Espaciado exterior */
+      border-radius: 6px;               /* Esquinas redondeadas */
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);  /* Sombra suave */
+      min-width: 200px; 
+    }
+    /* Porcentaje de descuento en rojo y grande */
+    .oferta-item .descuento { 
+      color: #d9534f;                   /* Color rojo */
+      font-weight: bold;                /* Texto grueso */
+      font-size: 18px; 
+    }
+    /* Precio anterior tachado y gris */
+    .oferta-item .precio-anterior { 
+      text-decoration: line-through;    /* Línea sobre el texto */
+      color: #999;                      /* Color gris */
+      margin-right: 8px; 
+    }
+    /* Precio nuevo en verde y grueso */
+    .oferta-item .precio-nuevo { 
+      color: #28a745;                   /* Color verde */
+      font-weight: bold; 
+    }
+  </style>
+</head>
+<!-- Inicia el cuerpo visible de la página -->
+<body>
+  <!-- Encabezado principal con título y descripción -->
+  <header>
+    <!-- Título principal H1 -->
+    <h1>Catálogo de Productos - Tienda Ejemplo</h1>
+    <!-- Párrafo introductorio -->
+    <p>Bienvenido a nuestro catálogo. Aquí encontrarás una selección de productos con sus descripciones, precios e imágenes. Usa los enlaces de contacto para más información.</p>
+  </header>
+
+  <!-- Sección de categorías de productos -->
+  <section>
+    <!-- Subtítulo H2 -->
+    <h2>Categorías</h2>
+    <!-- Lista no ordenada (sin números) -->
+    <ul>
+      <!-- Cada elemento de la lista -->
+      <li>Electrónica</li>
+      <li>Hogar</li>
+      <li>Deportes</li>
+      <li>Moda</li>
+      <li>Juguetes</li>
+    </ul>
+  </section>
+
+  <!-- Sección de productos destacados con tabla -->
+  <section class="productos">
+    <!-- Subtítulo -->
+    <h2>Productos destacados</h2>
+    <!-- Tabla con filas y columnas -->
+    <table>
+      <!-- Encabezado de la tabla -->
+      <thead>
+        <!-- Fila con títulos de columnas -->
+        <tr>
+          <th>Imagen</th>
+          <th>Nombre</th>
+          <th>Descripción</th>
+          <th>Precio</th>
+        </tr>
+      </thead>
+      <!-- Cuerpo de la tabla con datos -->
+      <tbody>
+        <!-- Primera fila: Smartphone -->
+        <tr>
+          <!-- Celda con imagen -->
+          <td><img src="images/smartphone.jpg" alt="Smartphone"></td>
+          <!-- Celda con nombre del producto -->
+          <td>Smartphone X100</td>
+          <!-- Celda con descripción -->
+          <td>Teléfono inteligente con pantalla OLED y cámara de 48MP.</td>
+          <!-- Celda con precio -->
+          <td>$299</td>
+        </tr>
+        <!-- Segunda fila: Aspiradora -->
+        <tr>
+          <td><img src="images/aspiradora.jpg" alt="Aspiradora"></td>
+          <td>Aspiradora TurboClean</td>
+          <td>Aspiradora inalámbrica, ligera y potente para el hogar.</td>
+          <td>$149</td>
+        </tr>
+        <!-- Tercera fila: Zapatillas -->
+        <tr>
+          <td><img src="images/zapatillas.jpg" alt="Zapatillas"></td>
+          <td>Zapatillas RunnerPro</td>
+          <td>Zapatillas deportivas para correr con amortiguación avanzada.</td>
+          <td>$89</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Sección de video incrustado -->
+  <section class="video">
+    <h2>Ver en acción</h2>
+    <p>Presentación de productos:</p>
+    <!-- incrusta un video de YouTube -->
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/e8X3ACToii0" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </section>
+
+  <!-- Sección de ofertas especiales con estilo destacado -->
+  <section class="ofertas">
+    <!-- Título con emoji -->
+    <h2>Ofertas Especiales</h2>
+    <!-- Descripción -->
+    <p>¡Aprovecha nuestras promociones limitadas!</p>
+    <!-- Contenedor para las tarjetas de ofertas -->
+    <div>
+      <!-- Primera tarjeta: Smartphone en oferta -->
+      <div class="oferta-item">
+        <!-- Nombre del producto en negrita -->
+        <strong>Smartphone X100</strong><br>
+        <!-- Precio original tachado -->
+        <span class="precio-anterior">$299</span>
+        <!-- Precio con descuento en verde -->
+        <span class="precio-nuevo">$199</span>
+        <!-- Porcentaje de descuento en rojo -->
+        <span class="descuento">-33%</span>
+      </div>
+      <!-- Segunda tarjeta: Aspiradora en oferta -->
+      <div class="oferta-item">
+        <strong>Aspiradora TurboClean</strong><br>
+        <span class="precio-anterior">$149</span>
+        <span class="precio-nuevo">$99</span>
+        <span class="descuento">-34%</span>
+      </div>
+      <!-- Tercera tarjeta: Zapatillas en oferta -->
+      <div class="oferta-item">
+        <strong>Zapatillas RunnerPro</strong><br>
+        <span class="precio-anterior">$89</span>
+        <span class="precio-nuevo">$59</span>
+        <span class="descuento">-34%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pie de página con información de contacto -->
+  <footer>
+    <!-- Título de la sección -->
+    <h2>Contacto</h2>
+    <!-- Párrafo con enlaces -->
+    <p class="contacto">
+      <!-- Enlace de correo electrónico (mailto abre el cliente de correo) -->
+      <a href="mailto:contacto@tiendaejemplo.com">contacto@tiendaejemplo.com</a>
+      <!-- Enlace a Facebook que se abre en nueva pestaña -->
+      <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a>
+      <!-- Enlace a Instagram que se abre en nueva pestaña -->
+      <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+      <!-- Enlace a Twitter que se abre en nueva pestaña -->
+      <a href="https://twitter.com" target="_blank" rel="noopener">Twitter</a>
+    </p>
+  </footer>
+</body>
+<!-- Cierra la etiqueta HTML -->
+</html>
